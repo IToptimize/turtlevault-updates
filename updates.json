@@ -1,7 +1,19 @@
 {
   "addons": {
     "turtle-vault@turtlevault.dk": {
-      "updates": []
+      "updates": [
+        {
+          "version": "1.6.0",
+          "update_link": "https://updates.itoptimize.dk/xpi/turtle-vault-1.6.0.xpi",
+          "update_hash": "sha256:93531e7bfc4af2246b6b20b6e2b5823c3e850e8b0955f0f211f2c8a6a372c644",
+          "update_info_url": "https://updates.itoptimize.dk/releases/1.6.0.md",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
     }
   }
 }
