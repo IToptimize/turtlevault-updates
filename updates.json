@@ -34,6 +34,17 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "1.7.2",
+          "update_link": "https://updates.itoptimize.dk/xpi/turtle-vault-1.7.2.xpi",
+          "update_hash": "sha256:887e2402fee38a32772c1fb6b049d15a05383482bf7e409e3dfefe8ab63d1b0c",
+          "update_info_url": "https://updates.itoptimize.dk/releases/1.7.2.md",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
